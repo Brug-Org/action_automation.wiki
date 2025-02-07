@@ -1,3 +1,9 @@
-# ti-lado-b / blabla
-# ti-lado-a / blabla
-# dev / release-2.39.5
+# Últimos Deploys
+
+## Usando Tabelas com Emojis
+
+| � Ambiente   | �️ Tag       |
+|---------------|--------------|
+| **Ambiente 1** | **v1.0.0**  |
+| **Ambiente 2** | **v1.1.0**  |
+| **Ambiente 3** | **v1.2.0**  |
