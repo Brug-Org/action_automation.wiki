@@ -1,7 +1,5 @@
 # Últimos Deploys
 
-## Usando Tabelas com Emojis
-
 | � Ambiente   | �️ Tag       |
 |---------------|--------------|
 | **Ambiente 1** | **v1.0.0**  |
